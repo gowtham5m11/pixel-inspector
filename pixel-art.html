@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Art Color Inspector</title>
+    <link rel="stylesheet" href="pixel-art.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <h1>Pixel Inspector</h1>
+            <p>Upload an image to begin.</p>
+            <input type="file" id="imageLoader" accept="image/png, image/jpeg, image/jpg, image/gif">
+            <hr>
+            <div id="imageInfo">
+                <h2>Image Details</h2>
+                <p id="imageSize">Size: N/A</p>
+                <div id="viewOptions" style="display: none;">
+                    <h2>View Options</h2>
+                    <label for="zoomSlider">Zoom: <span id="zoomValue">1</span>x</label>
+                    <input type="range" id="zoomSlider" min="1" max="20" value="1" step="1" style="width: 100%;">
+                </div>
+                <h2 id="colorPaletteHeader" style="display: none;">Color Palette</h2>
+                <div id="colorPalette"></div>
+            </div>
+        </aside>
+        <main class="main-content">
+            <div class="canvas-wrapper">
+                <canvas id="pixelCanvas"></canvas>
+            </div>
+            <div id="hoverColor" class="hover-color-box"></div>
+            <div id="nav-arrows" style="display: none;">
+                <button id="arrow-up" class="arrow">▲</button>
+                <button id="arrow-left" class="arrow">◄</button>
+                <button id="arrow-right" class="arrow">►</button>
+                <button id="arrow-down" class="arrow">▼</button>
+            </div>
+        </main> 
+    </div>
+    <script src="pixel-art.js"></script>
+</body>
+</html>
